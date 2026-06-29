@@ -1,0 +1,1590 @@
+<svg xmlns="http://w3.org" viewBox="0 0 840 1020" width="100%" height="100%">
+    <style>
+        text.layer-title {
+            fill: #374151;
+            font-family: system-ui, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        rect.board-edge {
+            fill: none;
+            stroke: #e5e7eb;
+            stroke-width: 2;
+            stroke-dasharray: 4;
+            x: 0;
+            y: 0;
+            width: 390;
+            height: 300;
+            rx: 12;
+        }
+
+        g.key-bg rect {
+            fill: #f3f4f6;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            rx: 6;
+            width: 50;
+            height: 50;
+        }
+        text.keyt-text-td {
+            fill: #6b7280;
+            font-family: system-ui, sans-serif;
+            font-size: 12px;
+        }
+        g.key-bg circle {
+            fill: #e0f2fe;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            cy: 25;
+            r: 22;
+        }
+        g.key-text text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            text-anchor: middle;
+            dominant-baseline: central;
+        }
+
+        rect.keybord-bg {
+            fill: #aaaaaa;
+            stroke: #777777;
+            stroke-width: 0.5;
+            width: 32;
+            height: 23;
+            x: 0.5;
+            y: 0.5;
+            rx: 2;
+        }
+        g.keybord-key rect {
+            fill: #f0f0f0;
+            width: 4;
+            height: 4;
+            rx: 0.5;
+        }
+        g.keybord-key circle {
+            fill: #f0f0f0;
+            cy: 2;
+            r: 2;
+        }
+        text.keybord-text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            dominant-baseline: central;
+        }
+    </style>
+
+    <!-- ==================== LAYER 0 ==================== -->
+    <g transform="translate(0, 0)">
+        <text x="20" y="30" class="layer-title">Main</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text>Q</text>
+                <text x="60">W</text>
+                <text x="120">E</text>
+                <text x="180">R</text>
+                <text x="240">T</text>
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <circle cx="325" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text>A</text>
+                <text x="60">S</text>
+                <text x="120">D</text>
+                <text x="180">F</text>
+                <text x="240">G</text>
+                <text x="300">🔇</text>
+                <text x="280" y="25">🔉</text>
+                <text x="320" y="25">🔊</text>
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" style="fill: #e0f2fe" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text>Z</text>
+                <text x="60">X</text>
+                <text x="120">C</text>
+                <text x="180">V</text>
+                <text x="240">B</text>
+                <text x="300">⌘P</text>
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text>ESC</text>
+                <text x="60">⌘</text>
+                <text x="120">⎇</text>
+                <text x="180">↹</text>
+                <text x="240">⎵</text>
+                <text x="300"></text>
+            </g>
+            <text x="327" y="233" class="keyt-text-td">TD1:無変換</text>
+            <text x="327" y="245" class="keyt-text-td">TD2:変換</text>
+            <g transform="translate(30,212)" class="key-text">
+                <text x="180">^</text>
+                <text x="240">Fn</text>
+                <text x="300">Sy</text>
+            </g>
+            <g transform="translate(20, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <circle cx="27" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">マウス固定モード</text>
+            </g>
+            <g transform="translate(170, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <circle cx="27" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="5" />
+                    <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">EEROM</text>
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="60">Y</text>
+                <text x="120">U</text>
+                <text x="180">I</text>
+                <text x="240">O</text>
+                <text x="300">P</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text>⌘⎇K</text>
+                <text x="60">H</text>
+                <text x="120">J</text>
+                <text x="180">K</text>
+                <text x="240">L</text>
+                <text x="300">-</text>
+            </g>
+            <g transform="translate(58,90)" class="key-text">
+                <text x="300">_</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text>🔇</text>
+                <text x="60">N</text>
+                <text x="120">M</text>
+                <text x="180">,</text>
+                <text x="240">,</text>
+                <text x="300">;</text>
+            </g>
+            <g transform="translate(58,150)" class="key-text">
+                <text x="180">&lt;</text>
+                <text x="240">&gt;</text>
+                <text x="300">:</text>
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text>⌫</text>
+                <text x="60">⏎</text>
+                <text x="300">⌦</text>
+            </g>
+            <g transform="translate(30,212)" class="key-text">
+                <text>^</text>
+                <text x="60">⇧</text>
+                <text x="300">⇧</text>
+            </g>
+
+            <g transform="translate(20, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">　Bluetooth</text>
+            </g>
+        </g>
+    </g>
+
+    <!-- ==================== LAYER 1 ==================== -->
+    <g transform="translate(0, 340)">
+        <text x="20" y="30" class="layer-title">Symbol</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text>!</text>
+                <text x="60">?</text>
+                <text x="120">=</text>
+                <text x="180">'</text>
+                <text x="240">~</text>
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <circle cx="325" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text>&</text>
+                <text x="60">#</text>
+                <text x="120">$</text>
+                <text x="180">"</text>
+                <text x="240">`</text>
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" style="fill: #e0f2fe; stroke: none" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text>@</text>
+                <text x="60">%</text>
+                <text x="120">^</text>
+                <text x="180">|</text>
+                <text x="240">＼</text>
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text y="-8">Caps</text>
+                <text y="8">Word</text>
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="60">Prt Sc</text>
+                <text x="120">7</text>
+                <text x="180">8</text>
+                <text x="240">9</text>
+                <text x="300">+</text>
+            </g>
+            <g transform="translate(50,30)" class="key-text">
+                <text x="60">⇧⌘S</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="60">\</text>
+                <text x="120">4</text>
+                <text x="180">5</text>
+                <text x="240">6</text>
+                <text x="300">*</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" style="fill: #9ca3af" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text x="120">1</text>
+                <text x="180">2</text>
+                <text x="240">3</text>
+                <text x="300">/</text>
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" />
+                <rect x="300" style="stroke: none" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text x="60">0</text>
+            </g>
+
+            <g transform="translate(20, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect x="5" />
+                    <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">　(　)</text>
+            </g>
+            <g transform="translate(110, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">　[　]</text>
+            </g>
+            <g transform="translate(200, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">　{　}</text>
+            </g>
+        </g>
+    </g>
+
+    <!-- ==================== LAYER 2 ==================== -->
+    <g transform="translate(0, 680)">
+        <text x="20" y="30" class="layer-title">AML</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <circle cx="325" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="280" y="25">PgDn</text>
+                <text x="320" y="25">PgUp</text>
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="fill: #e0f2fe; stroke: none" />
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="180">WU</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="120">MB1</text>
+                <text x="180">WD</text>
+                <text x="240">MB2</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+
+            <g transform="translate(20, 260)">
+                <rect class="keybord-bg" />
+                <g transform="translate(2, 2)" class="keybord-key">
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 7)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 12)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="10" />
+                    <rect x="15" />
+                    <rect x="20" />
+                    <rect x="25" />
+                </g>
+                <g transform="translate(2, 17)" class="keybord-key">
+                    <rect />
+                    <rect x="5" />
+                    <rect x="25" />
+                </g>
+                <text x="35" y="11" class="keybord-text">　MB3</text>
+            </g>
+        </g>
+    </g>
+</svg>
+
+<svg xmlns="http://w3.org" viewBox="0 0 840 1020" width="100%" height="100%">
+    <style>
+        text.layer-title {
+            fill: #374151;
+            font-family: system-ui, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        rect.board-edge {
+            fill: none;
+            stroke: #e5e7eb;
+            stroke-width: 2;
+            stroke-dasharray: 4;
+            x: 0;
+            y: 0;
+            width: 390;
+            height: 300;
+            rx: 12;
+        }
+
+        g.key-bg rect {
+            fill: #f3f4f6;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            rx: 6;
+            width: 50;
+            height: 50;
+        }
+        text.keyt-text-td {
+            fill: #6b7280;
+            font-family: system-ui, sans-serif;
+            font-size: 12px;
+        }
+        g.key-bg circle {
+            fill: #e0f2fe;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            cy: 25;
+            r: 22;
+        }
+        g.key-text text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            text-anchor: middle;
+            dominant-baseline: central;
+        }
+
+        rect.keybord-bg {
+            fill: #aaaaaa;
+            stroke: #777777;
+            stroke-width: 0.5;
+            width: 32;
+            height: 23;
+            x: 0.5;
+            y: 0.5;
+            rx: 2;
+        }
+        g.keybord-key rect {
+            fill: #f0f0f0;
+            width: 4;
+            height: 4;
+            rx: 0.5;
+        }
+        g.keybord-key circle {
+            fill: #f0f0f0;
+            cy: 2;
+            r: 2;
+        }
+        text.keybord-text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            dominant-baseline: central;
+        }
+    </style>
+
+    <!-- ==================== LAYER 0 ==================== -->
+    <g transform="translate(0, 0)">
+        <text x="20" y="30" class="layer-title">Mouse固定モード</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text>F1</text>
+                <text x="60">F2</text>
+                <text x="120">F3</text>
+                <text x="180">F4</text>
+                <text x="240">F5</text>
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <circle cx="325" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text>^A</text>
+                <text x="60">^S</text>
+                <text x="120">^D</text>
+                <text x="180">^F</text>
+                <text x="240">^G</text>
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" style="fill: #e0f2fe; stroke: none" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text>^Z</text>
+                <text x="60">^X</text>
+                <text x="120">^C</text>
+                <text x="180">^V</text>
+                <text x="240">APP</text>
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(30,212)" class="key-text">
+                <text x="240">Fn</text>
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="60">PrtSc</text>
+                <text x="120">PgUp</text>
+                <text x="180">WU</text>
+                <text x="240">PgDn</text>
+                <text x="300">⎇</text>
+            </g>
+            <g transform="translate(50,30)" class="key-text">
+                <text x="60">⇧⌘S</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="60">HOME</text>
+                <text x="120">MB1</text>
+                <text x="180">WD</text>
+                <text x="240">MB2</text>
+                <text x="300">END</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text x="60">F6</text>
+                <text x="120">F7</text>
+                <text x="180">F8</text>
+                <text x="240">F9</text>
+                <text x="300">F10</text>
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+        </g>
+    </g>
+
+    <!-- ==================== LAYER 1 ==================== -->
+    <g transform="translate(0, 340)">
+        <text x="20" y="30" class="layer-title">Function</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text>F1</text>
+                <text x="60">F2</text>
+                <text x="120">F3</text>
+                <text x="180">F4</text>
+                <text x="240">F5</text>
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <circle cx="325" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text>^A</text>
+                <text x="60">^S</text>
+                <text x="120">^D</text>
+                <text x="180">^F</text>
+                <text x="240">^G</text>
+                <text x="280" y="25">🔅</text>
+                <text x="320" y="25">🔆</text>
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" style="fill: #e0f2fe; stroke: none" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text>^Z</text>
+                <text x="60">^X</text>
+                <text x="120">^C</text>
+                <text x="180">^V</text>
+                <text x="240">APP</text>
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="60">PrtSc</text>
+                <text x="120">PgUp</text>
+                <text x="180">△</text>
+                <text x="240">PgDn</text>
+                <text x="300">⎇</text>
+            </g>
+            <g transform="translate(50,30)" class="key-text">
+                <text x="60">⇧⌘S</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="60">HOME</text>
+                <text x="120">◁</text>
+                <text x="180">▽</text>
+                <text x="240">▷</text>
+                <text x="300">END</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text x="60">F6</text>
+                <text x="120">F7</text>
+                <text x="180">F8</text>
+                <text x="240">F9</text>
+                <text x="300">F10</text>
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+        </g>
+    </g>
+    <g transform="translate(0, 680)">
+        <g transform="translate(20, 20)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　全角/半角</text>
+        </g>
+        <g transform="translate(20, 50)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect />
+                <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" />
+                <rect x="20" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　Caps Lock</text>
+        </g>
+        <g transform="translate(20, 80)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　Insert</text>
+        </g>
+        <g transform="translate(20, 110)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　Num Lock</text>
+        </g>
+        <g transform="translate(20, 140)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" />
+                <rect x="20" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　SysRq</text>
+        </g>
+        <g transform="translate(20, 170)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect />
+                <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　Pause/Break</text>
+        </g>
+        <g transform="translate(20, 200)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <circle cx="27" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　Scroll Lock</text>
+        </g>
+        <g transform="translate(430, 20)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　F11</text>
+        </g>
+        <g transform="translate(430, 50)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="25" style="fill: #ffaa00; stroke: #ff5500" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　F12</text>
+        </g>
+        <g transform="translate(430, 110)">
+            <rect class="keybord-bg" />
+            <g transform="translate(2, 2)" class="keybord-key">
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 7)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="10" />
+                <rect x="15" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 12)" class="keybord-key">
+                <rect />
+                <rect x="5" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="10" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="15" style="fill: #ffaa00; stroke: #ff5500" />
+                <rect x="20" />
+                <rect x="25" />
+            </g>
+            <g transform="translate(2, 17)" class="keybord-key">
+                <rect />
+                <rect x="5" />
+                <rect x="25" />
+            </g>
+            <text x="35" y="11" class="keybord-text">　カタカナ/ひらがな</text>
+        </g>
+    </g>
+</svg>
+
+<svg xmlns="http://w3.org" viewBox="0 0 840 1020" width="100%" height="100%">
+    <style>
+        text.layer-title {
+            fill: #374151;
+            font-family: system-ui, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        rect.board-edge {
+            fill: none;
+            stroke: #e5e7eb;
+            stroke-width: 2;
+            stroke-dasharray: 4;
+            x: 0;
+            y: 0;
+            width: 390;
+            height: 300;
+            rx: 12;
+        }
+
+        g.key-bg rect {
+            fill: #f3f4f6;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            rx: 6;
+            width: 50;
+            height: 50;
+        }
+        text.keyt-text-td {
+            fill: #6b7280;
+            font-family: system-ui, sans-serif;
+            font-size: 12px;
+        }
+        g.key-bg circle {
+            fill: #e0f2fe;
+            stroke: #9ca3af;
+            stroke-width: 1.5;
+            cy: 25;
+            r: 22;
+        }
+        g.key-text text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            text-anchor: middle;
+            dominant-baseline: central;
+        }
+
+        rect.keybord-bg {
+            fill: #aaaaaa;
+            stroke: #777777;
+            stroke-width: 0.5;
+            width: 32;
+            height: 23;
+            x: 0.5;
+            y: 0.5;
+            rx: 2;
+        }
+        g.keybord-key rect {
+            fill: #f0f0f0;
+            width: 4;
+            height: 4;
+            rx: 0.5;
+        }
+        g.keybord-key circle {
+            fill: #f0f0f0;
+            cy: 2;
+            r: 2;
+        }
+        text.keybord-text {
+            fill: #4b5563;
+            font-family: system-ui, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            dominant-baseline: central;
+        }
+    </style>
+
+    <!-- ==================== LAYER 0 ==================== -->
+    <g transform="translate(0, 0)">
+        <text x="20" y="30" class="layer-title">Bluetooth</text>
+
+        <!-- 左手側 (Left Side) -->
+        <g transform="translate(10, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+            </g>
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <circle cx="325" style="stroke: none" />
+            </g>
+            <!-- 第3行  -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="fill: #e0f2fe; stroke: none" />
+            </g>
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect style="stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text x="240">Boot</text>
+                <text x="300">Reset</text>
+            </g>
+        </g>
+
+        <!-- 右手側 (Right Side) -->
+        <g transform="translate(420, 40)">
+            <rect class="board-edge" />
+            <!-- 第1行 -->
+            <g transform="translate(20,20)" class="key-bg">
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" />
+                <rect x="240" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,45)" class="key-text">
+                <text x="60">BT 0</text>
+                <text x="120">BT 1</text>
+                <text x="180">BT 2</text>
+                <text x="240">BT 3</text>
+                <text x="300">BT 4</text>
+            </g>
+
+            <!-- 第2行 -->
+            <g transform="translate(20,80)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" />
+                <rect x="120" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" style="stroke: none" />
+            </g>
+            <g transform="translate(45,105)" class="key-text">
+                <text x="60">Bat</text>
+                <text x="120">ZMK</text>
+            </g>
+
+            <!-- 第3行 -->
+            <g transform="translate(20,140)" class="key-bg">
+                <rect style="fill: #e0f2fe; stroke: none" />
+                <rect x="60" style="stroke: none" />
+                <rect x="120" style="stroke: none" />
+                <rect x="180" style="stroke: none" />
+                <rect x="240" style="stroke: none" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,165)" class="key-text">
+                <text x="300">Bt C</text>
+            </g>
+
+            <!-- 親指キー -->
+            <g transform="translate(20,200)" class="key-bg">
+                <rect />
+                <rect x="60" />
+                <rect x="300" />
+            </g>
+            <g transform="translate(45,225)" class="key-text">
+                <text>Reset</text>
+                <text x="60">Boot</text>
+                <text x="300">Bt CA</text>
+            </g>
+        </g>
+    </g>
+</svg>
